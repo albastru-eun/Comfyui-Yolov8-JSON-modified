@@ -1,4 +1,4 @@
-# Modified version of Comfyui-Yolov8-JSON for Custom Models
+# Modified version of Comfyui-Yolov8-JSON for custom models
 
 This is a modified version of [Comfyui-Yolov8-JSON](https://github.com/prodogape/Comfyui-Yolov8-JSON) with support for loading custom YOLOv8 models.
 
