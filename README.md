@@ -51,3 +51,6 @@ ComfyUI/input/yolov8/my_custom_model.pt
 ```
 
 The custom model can then be used for object detection with the **Load Yolov8 Model From Path** node.
+
+<img width="611" height="512" alt="image" src="https://github.com/user-attachments/assets/76c09d4a-7464-4ab8-96cb-d8ab125ac072" />
+
