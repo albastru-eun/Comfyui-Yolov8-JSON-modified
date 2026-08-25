@@ -4,7 +4,7 @@ This is a modified version of [Comfyui-Yolov8-JSON](https://github.com/prodogape
 
 Modifications include support for loading custom YOLOv8 models including custom labels from:
 
-ComfyUI/input/yolov8/
+ComfyUI/input/
 
 ## MODEL
 
