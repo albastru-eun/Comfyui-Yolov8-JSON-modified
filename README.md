@@ -2,6 +2,10 @@
 
 This is a modified version of [Comfyui-Yolov8-JSON](https://github.com/prodogape/Comfyui-Yolov8-JSON) with support for loading custom YOLOv8 models.
 
+Modifications include support for loading custom YOLOv8 models including custom labels from:
+
+ComfyUI/input/yolov8/
+
 ## MODEL
 
 This node supports both the original YOLOv8 models and custom YOLOv8 models.
